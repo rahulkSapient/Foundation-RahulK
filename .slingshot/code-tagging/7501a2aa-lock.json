@@ -1,0 +1,72 @@
+{
+  ".agent\\instructions.md": {
+    "filename": "instructions.md",
+    "path": ".agent\\instructions.md",
+    "version": "1.2",
+    "contextFile": "7501a2aa-context.json",
+    "chunks": {
+      "aa4057": {
+        "user": "Rahul Kotamgari",
+        "model": "gpt-5.6-luna",
+        "timestamp": 1797507053,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "3.8.0",
+        "source": "chat",
+        "type": "copyCode",
+        "extraContext": {
+          "promptMessage": "2caaeb7b"
+        },
+        "hash": "d5bce0b2",
+        "messageId": "system_d571e9c0-fa0c-11f1-9c6f-a3d8a1aa75ff",
+        "codeBlockId": "system_d571e9c0-fa0c-11f1-9c6f-a3d8a1aa75ff-Codeblock-1",
+        "isActive": true,
+        "hoverData": "\n### Slingshot Generated Code\n\n- **user**: Rahul Kotamgari\n- **model**: gpt-5.6-luna\n- **timestamp**: 12/17/2026, 5:00:53 PM\n- **source**: chat\n- **type**: copyCode\n"
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "aa4057",
+        "hash": "810b2bce",
+        "encoded": "#%20Slingshot%20workflow",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "aa4057",
+        "hash": "6e923b19",
+        "encoded": "-%20Before%20modifying%20files,%20provide%20a%20concise%20implementation%20plan.",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "aa4057",
+        "hash": "dae1facb",
+        "encoded": "-%20Wait%20for%20explicit%20user%20approval%20of%20the%20plan.",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "aa4057",
+        "hash": "de1b6c75",
+        "encoded": "-%20Do%20not%20create%20or%20edit%20files%20until%20approval%20is%20received.",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "aa4057",
+        "hash": "c40fe99a",
+        "encoded": "-%20After%20approval,%20implement%20the%20approved%20plan%20only.",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "aa4057",
+        "hash": "aa52958d",
+        "encoded": "-%20Before%20finishing,%20run%20the%20relevant%20tests,%20linting,%20type%20checks,%20or%20build%20commands.",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "aa4057",
+        "hash": "4c677aec",
+        "encoded": "-%20Report%20changed%20files%20and%20validation%20results.",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

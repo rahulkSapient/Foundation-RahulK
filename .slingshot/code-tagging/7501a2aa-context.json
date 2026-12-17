@@ -1,0 +1,15 @@
+{
+  "filename": "instructions.md",
+  "path": ".agent\\instructions.md",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "2caaeb7b": {
+      "value": "Plan first: ask for a plan, review it, then let slingshot make the change, where and how to set these"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

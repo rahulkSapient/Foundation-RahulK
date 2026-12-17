@@ -1,0 +1,102 @@
+{
+  "LWC_Coding_Standards.md": {
+    "filename": "LWC_Coding_Standards.md",
+    "path": "LWC_Coding_Standards.md",
+    "version": "1.2",
+    "contextFile": "04d0e170-context.json",
+    "chunks": {
+      "df3544": {
+        "user": "Rahul Kotamgari",
+        "model": "gpt-5.6-luna",
+        "timestamp": 1797503763,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "3.8.0",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "2c59f6eb"
+        },
+        "hash": "0aef940c",
+        "messageId": "system_6a632920-fa05-11f1-9c6f-a3d8a1aa75ff",
+        "codeBlockId": null,
+        "isActive": true,
+        "hoverData": "\n### Slingshot Generated Code\n\n- **user**: Rahul Kotamgari\n- **model**: gpt-5.6-luna\n- **timestamp**: 12/17/2026, 4:06:03 PM\n- **source**: chat\n- **type**: applyChanges\n"
+      }
+    },
+    "lines": {
+      "1": {
+        "chunkId": "df3544",
+        "hash": "2c2ff9bf",
+        "encoded": "#%20LWC%20Coding%20Standards",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "df3544",
+        "hash": "f17c0288",
+        "encoded": "-%20Use%20clear,%20descriptive%20names%20for%20components,%20properties,%20and%20handlers.",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "df3544",
+        "hash": "01b7a43f",
+        "encoded": "-%20Keep%20components%20small%20and%20focused%20on%20one%20responsibility.",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "df3544",
+        "hash": "162f0ba0",
+        "encoded": "-%20Prefer%20Lightning%20Data%20Service%20and%20%60@wire%60%20for%20Salesforce%20data%20access.",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "df3544",
+        "hash": "fa86486b",
+        "encoded": "-%20Validate%20and%20sanitize%20user-provided%20or%20external%20data.",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "df3544",
+        "hash": "8c004ddb",
+        "encoded": "-%20Do%20not%20expose%20secrets,%20tokens,%20or%20sensitive%20information%20in%20client-side%20code.",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "df3544",
+        "hash": "ae039131",
+        "encoded": "-%20Use%20SLDS%20and%20semantic%20HTML%20to%20maintain%20consistent,%20accessible%20UI.",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "df3544",
+        "hash": "d3a32abf",
+        "encoded": "-%20Support%20keyboard%20navigation,%20visible%20focus,%20and%20meaningful%20labels.",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "df3544",
+        "hash": "6e88ee11",
+        "encoded": "-%20Avoid%20direct%20DOM%20manipulation%20unless%20required;%20use%20template%20bindings%20instead.",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "df3544",
+        "hash": "82322f1f",
+        "encoded": "-%20Handle%20asynchronous%20errors%20and%20display%20safe,%20user-friendly%20messages.",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "df3544",
+        "hash": "a54342cc",
+        "encoded": "-%20Remove%20event%20listeners,%20timers,%20and%20subscriptions%20when%20components%20are%20destroyed.",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "df3544",
+        "hash": "cee1ebbd",
+        "encoded": "-%20Keep%20JavaScript%20logic%20testable%20and%20avoid%20unnecessary%20shared%20state.",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

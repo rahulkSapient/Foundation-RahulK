@@ -1,0 +1,186 @@
+{
+  ".slingshot\\skills\\create-commit\\SKILL.md": {
+    "filename": "SKILL.md",
+    "path": ".slingshot\\skills\\create-commit\\SKILL.md",
+    "version": "1.2",
+    "contextFile": "a106f05d-context.json",
+    "chunks": {
+      "79489d": {
+        "user": "Rahul Kotamgari",
+        "model": "gpt-5.6-luna",
+        "timestamp": 1797507934,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "3.8.0",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "46ed3d7e"
+        },
+        "hash": "4a1e719d",
+        "messageId": "system_363655a0-fa0f-11f1-9c6f-a3d8a1aa75ff",
+        "codeBlockId": null,
+        "isActive": true,
+        "hoverData": "\n### Slingshot Generated Code\n\n- **user**: Rahul Kotamgari\n- **model**: gpt-5.6-luna\n- **timestamp**: 12/17/2026, 5:15:34 PM\n- **source**: agent\n- **type**: agentWriteTool\n"
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "79489d",
+        "hash": "cc1bda63",
+        "encoded": "---",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "79489d",
+        "hash": "902a2fce",
+        "encoded": "name:%20create-commit",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "79489d",
+        "hash": "9b8dfcce",
+        "encoded": "description:%20Stage%20all%20new%20and%20modified%20repository%20changes%20and%20create%20a%20Git%20commit.",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "79489d",
+        "hash": "c48bf612",
+        "encoded": "---",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "79489d",
+        "hash": "2b06a6ba",
+        "encoded": "#%20Create%20Commit",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "79489d",
+        "hash": "b01d96ab",
+        "encoded": "Use%20this%20skill%20when%20the%20user%20asks%20to%20commit%20the%20current%20repository%20changes.",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "79489d",
+        "hash": "c28c7219",
+        "encoded": "##%20Workflow",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "79489d",
+        "hash": "38c64779",
+        "encoded": "1.%20Confirm%20the%20workspace%20is%20a%20Git%20repository.",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "79489d",
+        "hash": "2343ae70",
+        "encoded": "2.%20Review%20the%20current%20status%20and%20summarize%20the%20files%20that%20will%20be%20included.",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "79489d",
+        "hash": "e051cf1e",
+        "encoded": "3.%20Determine%20the%20commit%20message:",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "79489d",
+        "hash": "a45c0c88",
+        "encoded": "-%20Use%20the%20user's%20exact%20message%20when%20one%20is%20provided.",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "79489d",
+        "hash": "009fea64",
+        "encoded": "-%20Otherwise,%20ask%20the%20user%20for%20a%20concise%20commit%20message%20before%20staging%20or%20committing.",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "79489d",
+        "hash": "33c6c55e",
+        "encoded": "4.%20Stage%20all%20intended%20new%20and%20modified%20changes%20with%20%60git%20add%20-A%60.",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "79489d",
+        "hash": "fc6d2f83",
+        "encoded": "5.%20Recheck%20the%20staged%20diff%20and%20status.%20Do%20not%20proceed%20if%20the%20staged%20changes%20contain%20unexpected%20files%20or%20secrets.",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "79489d",
+        "hash": "425e5285",
+        "encoded": "6.%20Create%20the%20commit%20with%20the%20approved%20message.",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "79489d",
+        "hash": "c4e1fcea",
+        "encoded": "7.%20Report%20the%20commit%20hash%20and%20a%20short%20summary%20of%20the%20committed%20files.",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "79489d",
+        "hash": "7ca69abe",
+        "encoded": "##%20Safety%20Requirements",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "79489d",
+        "hash": "a6c0d701",
+        "encoded": "-%20Never%20use%20%60git%20reset%20--hard%60,%20%60git%20clean%60,%20force-push,%20or%20amend%20an%20existing%20commit.",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "79489d",
+        "hash": "26f2c942",
+        "encoded": "-%20Do%20not%20change%20file%20contents%20as%20part%20of%20this%20skill.",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "79489d",
+        "hash": "e3ac9594",
+        "encoded": "-%20Respect%20%60.gitignore%60;%20do%20not%20force-add%20ignored%20files.",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "79489d",
+        "hash": "4f097d77",
+        "encoded": "-%20Stop%20and%20ask%20for%20confirmation%20if%20sensitive%20files,%20credentials,%20private%20keys,%20or%20unrelated%20changes%20are%20detected.",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "79489d",
+        "hash": "b0e47c9d",
+        "encoded": "-%20If%20staging%20or%20committing%20fails,%20report%20the%20error%20without%20retrying%20destructive%20commands.",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "79489d",
+        "hash": "f0c07d26",
+        "encoded": "##%20Commit%20Message%20Guidelines",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "79489d",
+        "hash": "76c1c543",
+        "encoded": "-%20Use%20imperative%20mood,%20such%20as%20%60Add%20account%20validation%60.",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "79489d",
+        "hash": "c72840d4",
+        "encoded": "-%20Keep%20the%20subject%20concise,%20preferably%2072%20characters%20or%20fewer.",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "79489d",
+        "hash": "4eb9573c",
+        "encoded": "-%20Add%20a%20body%20only%20when%20the%20change%20needs%20additional%20context.",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

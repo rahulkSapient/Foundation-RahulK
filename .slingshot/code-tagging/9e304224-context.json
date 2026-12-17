@@ -1,0 +1,15 @@
+{
+  "filename": "Apex_Coding_Standards.md",
+  "path": "Apex_Coding_Standards.md",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "2c59f6eb": {
+      "value": "create Apex_Coding_Standards.md and LWC_Coding_Standards.md in the workspace\nroot with basic standards, keep the files simple and small"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

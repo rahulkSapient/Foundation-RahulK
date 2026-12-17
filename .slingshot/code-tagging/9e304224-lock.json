@@ -1,0 +1,96 @@
+{
+  "Apex_Coding_Standards.md": {
+    "filename": "Apex_Coding_Standards.md",
+    "path": "Apex_Coding_Standards.md",
+    "version": "1.2",
+    "contextFile": "9e304224-context.json",
+    "chunks": {
+      "6dd6c4": {
+        "user": "Rahul Kotamgari",
+        "model": "gpt-5.6-luna",
+        "timestamp": 1797503754,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "3.8.0",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "2c59f6eb"
+        },
+        "hash": "ef77ce9f",
+        "messageId": "system_6a632920-fa05-11f1-9c6f-a3d8a1aa75ff",
+        "codeBlockId": null,
+        "isActive": true,
+        "hoverData": "\n### Slingshot Generated Code\n\n- **user**: Rahul Kotamgari\n- **model**: gpt-5.6-luna\n- **timestamp**: 12/17/2026, 4:05:54 PM\n- **source**: chat\n- **type**: applyChanges\n"
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "6dd6c4",
+        "hash": "a4bdceea",
+        "encoded": "#%20Apex%20Coding%20Standards",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "6dd6c4",
+        "hash": "886c88de",
+        "encoded": "-%20Use%20clear,%20descriptive%20names%20for%20classes,%20methods,%20and%20variables.",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "6dd6c4",
+        "hash": "f59d99c4",
+        "encoded": "-%20Apply%20%60with%20sharing%60%20by%20default%20unless%20there%20is%20a%20documented%20reason%20otherwise.",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "6dd6c4",
+        "hash": "d8c546f4",
+        "encoded": "-%20Write%20bulk-safe%20code;%20never%20place%20SOQL%20queries%20or%20DML%20statements%20inside%20loops.",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "6dd6c4",
+        "hash": "56d80da4",
+        "encoded": "-%20Enforce%20CRUD%20and%20field-level%20security%20before%20querying%20or%20updating%20data.",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "6dd6c4",
+        "hash": "e16442ed",
+        "encoded": "-%20Use%20bind%20variables%20in%20SOQL%20and%20validate%20external%20input.",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "6dd6c4",
+        "hash": "39d2c486",
+        "encoded": "-%20Handle%20exceptions%20explicitly%20and%20return%20safe,%20meaningful%20error%20messages.",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "6dd6c4",
+        "hash": "790d1995",
+        "encoded": "-%20Avoid%20hard-coded%20IDs,%20secrets,%20and%20configuration%20values.",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "6dd6c4",
+        "hash": "8c313357",
+        "encoded": "-%20Keep%20methods%20small%20and%20focused%20on%20one%20responsibility.",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "6dd6c4",
+        "hash": "d0832274",
+        "encoded": "-%20Write%20tests%20for%20success,%20error,%20bulk,%20and%20security%20scenarios.",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "6dd6c4",
+        "hash": "1710d5d0",
+        "encoded": "-%20Use%20%60System.assert%60%20statements%20that%20verify%20meaningful%20outcomes.",
+        "prevChunkIds": []
+      }
+    }
+  }
+}
