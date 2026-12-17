@@ -1,0 +1,258 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 8 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 2974 >>
+stream
+q
+0.05 0.20 0.40 rg
+BT /F1 24 Tf 54 738 Td (Technical Design Note) Tj ET
+0 0 0 rg
+BT /F1 11 Tf 54 698 Td (Project references, workflow, agent skill, and Employee Salesforce implementation) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 664 Td (Purpose) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 642 Td (This note explains the reusable reference files, project instructions, approval) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 628 Td (workflow, commit skill, and Employee Salesforce solution in simple language.) Tj ET
+0.10 0.25 0.45 rg
+BT /F1 14 Tf 54 609 Td (1. Reference Files) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 579 Td (Reference files provide reusable guidance for future conversations and coding) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 565 Td (tasks. They describe how code should be written; they do not execute code by) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 551 Td (themselves.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 532 Td (- Apex_Coding_Standards.md - Secure and maintainable Apex guidance: naming, sharing,) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 518 Td (- CRUD/FLS, SOQL/DML, exceptions, and testing.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 499 Td (- LWC_Coding_Standards.md - LWC guidance for LDS, @wire, SLDS, accessibility, error) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 485 Td (- handling, and client-side security.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 466 Td (Keeping these files short makes them easy to reuse as project background) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 452 Td (information.) Tj ET
+0.10 0.25 0.45 rg
+BT /F1 14 Tf 54 433 Td (2. Project Instructions) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 403 Td (The project instructions are stored in .agent/instructions.md and define a) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 389 Td (controlled change process:) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 370 Td (1. Inspect the relevant project files and understand the request.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 351 Td (2. Write a concise implementation plan.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 332 Td (3. Wait for the user to review and approve the plan.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 313 Td (4. Implement only the approved changes.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 294 Td (5. Run relevant validation, tests, linting, or build checks.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 275 Td (6. Report changed files and validation results.) Tj ET
+0.10 0.25 0.45 rg
+BT /F1 14 Tf 54 256 Td (3. Plan, Review, and Approval Flow) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 226 Td (The approval step gives the user control before files are changed. If the plan is) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 212 Td (not approved, the plan is revised or the requirements are clarified.) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 193 Td (User request -> Inspect project -> Write plan -> User review) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 173 Td (^ |) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 153 Td (+------ Revise or clarify <--- No -----+) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 133 Td (| Yes) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 113 Td (Implement approved changes) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 93 Td (|) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 73 Td (Validate and report results) Tj ET
+Q
+endstream
+endobj
+5 0 obj
+<< /Length 3266 >>
+stream
+q
+0.10 0.25 0.45 rg
+BT /F1 14 Tf 54 738 Td (4. Create Commit Agent Skill) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 708 Td (The skill is stored in .slingshot/skills/create-commit/SKILL.md. It is used when) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 694 Td (the user asks to create a Git commit.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 675 Td (1. Confirm the workspace is a Git repository.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 656 Td (2. Review the current status and summarize pending files.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 637 Td (3. Use the exact user-provided commit message, or request one.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 618 Td (4. Stage all intended changes with git add -A.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 599 Td (5. Review the staged files for unexpected content or secrets.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 580 Td (6. Create the commit and report its hash.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 561 Td (Safety rules prohibit hard reset, clean, force-push, amend, and force-add) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 547 Td (operations. The skill must stop if credentials, private keys, secrets, or) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 533 Td (unrelated unexpected files are found.) Tj ET
+0.10 0.25 0.45 rg
+BT /F1 14 Tf 54 514 Td (5. Employee Salesforce Design) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 484 Td (Employee__c is a custom Salesforce object. Its display label is Employee and its) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 470 Td (record name is an auto-number in the EMP-0000 format.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 451 Td (- Employee_ID__c - Required unique text identifier.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 432 Td (- Department__c - Required department picklist.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 413 Td (- Job_Title__c - Required employee role text.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 394 Td (- Hire_Date__c - Required hire date.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 375 Td (- Employment_Status__c - Required Active, On Leave, or Inactive picklist.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 356 Td (The System Administrator profile has create, read, edit, delete, View All, and) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 342 Td (Modify All access to Employee__c. It also has read and edit access to all five) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 328 Td (custom fields.) Tj ET
+0.10 0.25 0.45 rg
+BT /F1 14 Tf 54 309 Td (6. Trigger and Handler Design) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 279 Td (EmployeeTrigger.trigger runs before insert and before update. It delegates) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 265 Td (business logic to EmployeeTriggerHandler.cls instead of placing logic directly in) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 251 Td (the trigger.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 232 Td (- On insert, a blank Employment_Status__c is set to Active.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 213 Td (- On insert and update, a future Hire_Date__c is rejected with addError\(\).) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 194 Td (- The handler processes the complete trigger list and is bulk-safe.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 175 Td (- No SOQL or DML is performed inside the loop.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 156 Td (- The handler uses with sharing.) Tj ET
+0.10 0.25 0.45 rg
+BT /F1 14 Tf 54 137 Td (7. Trigger Processing Flow) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 107 Td (Insert or update Employee__c) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 87 Td (|) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 67 Td (v) Tj ET
+Q
+endstream
+endobj
+6 0 obj
+<< /Length 2492 >>
+stream
+q
+0 0 0 rg
+BT /F1 9 Tf 54 738 Td (EmployeeTrigger -> EmployeeTriggerHandler) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 718 Td (| |) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 698 Td (| +-- Future date: addError, reject save) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 678 Td (+-- Blank status: set Active) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 658 Td (|) Tj ET
+0 0 0 rg
+BT /F1 9 Tf 54 638 Td (Valid record: save) Tj ET
+0.10 0.25 0.45 rg
+BT /F1 14 Tf 54 618 Td (8. Test Design) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 588 Td (EmployeeTriggerHandlerTest.cls contains four tests:) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 569 Td (- defaultsEmploymentStatusOnInsert verifies the Active default.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 550 Td (- rejectsFutureHireDateOnInsert verifies insert validation.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 531 Td (- rejectsFutureHireDateOnUpdate verifies update validation.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 512 Td (- handlesBulkInsert verifies a 200-record bulk operation.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 493 Td (The tests use Test.startTest\(\) and Test.stopTest\(\) around the operations being) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 479 Td (tested and use assertions to verify meaningful results.) Tj ET
+0.10 0.25 0.45 rg
+BT /F1 14 Tf 54 460 Td (9. Validation and Deployment) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 430 Td (The trigger, handler, and test class were deployed successfully to the default) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 416 Td (Salesforce org.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 397 Td (- Deployment status: Succeeded.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 378 Td (- Components deployed: 3.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 359 Td (- Tests executed: 4.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 340 Td (- Test failures: 0.) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 321 Td (- Salesforce API version: 68.0.) Tj ET
+0.10 0.25 0.45 rg
+BT /F1 14 Tf 54 302 Td (10. Quick Reference) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 272 Td (- Apex standards: Apex_Coding_Standards.md) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 253 Td (- LWC standards: LWC_Coding_Standards.md) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 234 Td (- Workflow instructions: .agent/instructions.md) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 215 Td (- Commit skill: .slingshot/skills/create-commit/SKILL.md) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 196 Td (- Trigger logic: force-app/main/default/triggers/EmployeeTrigger.trigger) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 177 Td (- Handler logic: force-app/main/default/classes/EmployeeTriggerHandler.cls) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 54 158 Td (- Tests: force-app/main/default/classes/EmployeeTriggerHandlerTest.cls) Tj ET
+Q
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000203 00000 n 
+0000003229 00000 n 
+0000006547 00000 n 
+0000009091 00000 n 
+0000009217 00000 n 
+0000009343 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+9469
+%%EOF
